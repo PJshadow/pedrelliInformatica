@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedrelli Informática - Soluções em Tecnologia</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Montserrat:wght@600;800&display=swap"
+        rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/css/style.css">
+    <style>
+        /* Custom font adjustments for Tech Vibe */
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        .navbar-brand,
+        .hero-title {
+            font-family: 'Montserrat', sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .hero-title {
+            font-weight: 800;
+        }
+
+        .navbar-dark .navbar-nav .nav-link {
+            font-weight: 600;
+        }
+
+        .logo-container {
+            border: 5px solid var(--accent-color);
+            box-shadow: 0 0 20px rgba(0, 229, 255, 0.3);
+        }
+
+        .product-img-container {
+            position: relative;
+        }
+
+        .product-img-container img {
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" style="background-color: var(--secondary-color);">
+        <div class="container-fluid">
+            <!-- Center Logo -->
+            <div class="logo-container">
+                <img src="/images/logo_pedrelli.png" alt="Pedrelli Informática Logo" class="logo-img">
+            </div>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-between" id="navbarNav">
+                <ul class="navbar-nav me-auto ps-lg-5 text-center">
+                    <li class="nav-item"><a class="nav-link nav-spacer-right" href="#home">Início</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#products">Produtos</a></li>
+                </ul>
+                <ul class="navbar-nav ms-auto pe-lg-5 text-center">
+                    <li class="nav-item"><a class="nav-link nav-spacer-left" href="#services">Serviços</a></li>
+                    <li class="nav-item"><a class="nav-link" href="https://wa.me/5547992652523"
+                            target="_blank">Contato</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <!-- Static Background -->
+        <div class="hero-background">
+            <img src="/images/hero_tech.png" alt="Tech Setup">
+        </div>
+
+        <!-- Animated Gaming Particles -->
+        <div class="gaming-elements">
+            <!-- Gamepad -->
+            <i class="fas fa-gamepad floating-icon icon-1"></i>
+            <!-- Headset -->
+            <i class="fas fa-headset floating-icon icon-2"></i>
+            <!-- Mouse -->
+            <i class="fas fa-mouse floating-icon icon-3"></i>
+            <!-- Keyboard -->
+            <i class="fas fa-keyboard floating-icon icon-4"></i>
+            <!-- Ghost/Pacman style or Laptop -->
+            <i class="fas fa-ghost floating-icon icon-5"></i>
+        </div>
+
+        <!-- Overlay Text Content -->
+        <div class="hero-content">
+            <h1 class="hero-title">Pedrelli Informática</h1>
+            <p class="hero-subtitle">Hardware, Eletrônicos e Assistência Técnica Especializada.</p>
+            <div class="hero-btn-container">
+                <a href="https://wa.me/5547992652523" class="btn btn-primary btn-hero">
+                    <i class="fab fa-whatsapp"></i> FALE COM ESPECIALISTA
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products/Services Grid -->
+    <section id="products">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Nossas Soluções</h2>
+            <div class="row g-4">
+                <!-- Hardware -->
+                <div class="col-md-3 animate-on-scroll">
+                    <div class="product-card">
+                        <div class="product-img-container">
+                            <img src="/images/hardware_card.png" alt="Hardware">
+                        </div>
+                        <div class="card-body text-center p-3">
+                            <h4>Hardware</h4>
+                            <p class="text-muted">Placas de vídeo, processadores e upgrades para seu PC.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Games -->
+                <div class="col-md-3 animate-on-scroll">
+                    <div class="product-card">
+                        <div class="product-img-container">
+                            <img src="/images/consoles_card.png" alt="Videogames">
+                        </div>
+                        <div class="card-body text-center p-3">
+                            <h4>Videogames</h4>
+                            <p class="text-muted">Consoles, controles e os melhores jogos.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Accessories -->
+                <div class="col-md-3 animate-on-scroll">
+                    <div class="product-card">
+                        <div class="product-img-container">
+                            <img src="/images/accessories_card.png" alt="Acessórios">
+                        </div>
+                        <div class="card-body text-center p-3">
+                            <h4>Acessórios</h4>
+                            <p class="text-muted">Mouses, teclados, headsets e muito mais.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Repairs -->
+                <div class="col-md-3 animate-on-scroll">
+                    <div class="product-card">
+                        <div class="product-img-container">
+                            <img src="/images/repair_card.png" alt="Assistência Técnica">
+                        </div>
+                        <div class="card-body text-center p-3">
+                            <h4>Manutenção</h4>
+                            <p class="text-muted">Reparos rápidos e especializados em computadores e notebooks.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-5 animate-on-scroll">
+                <p class="text-muted small">* Consulte nosso catálogo completo pelo WhatsApp</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Description/Quality -->
+    <section id="services" class="quality-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <!-- Using hero tech image again or another if available, or just keeping layout clean. Reusing tech hero for variety or accessories -->
+                <div class="col-lg-6 order-lg-2 animate-on-scroll">
+                    <div class="quality-img-container shadow-lg rounded">
+                        <img src="/images/hero_gaming.png" alt="Laboratório Gamer" class="img-fluid rounded">
+                    </div>
+                </div>
+                <div class="col-lg-6 order-lg-1 animate-on-scroll">
+                    <h2 class="section-title text-start">Qualidade Garantida</h2>
+                    <h3 class="mb-4">Seu equipamento em boas mãos</h3>
+                    <p class="lead">Na Pedrelli Informática, entendemos o quanto a tecnologia é essencial no seu dia a
+                        dia.</p>
+                    <p>Contamos com um laboratório equipado e técnicos experientes para resolver problemas de hardware e
+                        software com agilidade. Além disso, oferecemos uma linha completa de produtos gamer e
+                        corporativos.</p>
+                    <p><strong>Entregamos em toda a região!</strong> Entre em contato e confira nossas ofertas.</p>
+                    <a href="https://wa.me/5547992652523" class="btn btn-outline-primary mt-3">
+                        <i class="fab fa-whatsapp"></i> SOLICITAR ORÇAMENTO
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Authority/Diferenciais Section -->
+    <section id="features" class="features-section">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Por que escolher a Pedrelli?</h2>
+            <div class="row g-4 text-center">
+                <div class="col-md-4 animate-on-scroll">
+                    <div class="feature-box">
+                        <div class="feature-icon"><i class="fas fa-microchip"></i></div>
+                        <h4 class="feature-title">Laboratório Especializado</h4>
+                        <p class="text-muted">Equipamentos de ponta e técnicos capacitados para diagnósticos precisos e
+                            seguros.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 animate-on-scroll">
+                    <div class="feature-box">
+                        <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                        <h4 class="feature-title">Garantia nos Serviços</h4>
+                        <p class="text-muted">Transparência e garantia em todas as peças e manutenções realizadas.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 animate-on-scroll">
+                    <div class="feature-box">
+                        <div class="feature-icon"><i class="fas fa-bolt"></i></div>
+                        <h4 class="feature-title">Agilidade na Entrega</h4>
+                        <p class="text-muted">Sabemos que você não pode parar. Priorizamos rapidez sem perder a
+                            qualidade.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="location-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 animate-on-scroll">
+                    <h2 class="section-title text-start">Onde Estamos</h2>
+                    <p class="lead"><i class="fas fa-map-marker-alt text-primary me-2"></i> R. Feliciano Bortolini, 1453
+                        - Sala 02</p>
+                    <p class="mb-4">Barra do Rio Cerro, Jaraguá do Sul - SC, 89260-180</p>
+                    <a href="https://wa.me/5547992652523" class="btn btn-success btn-lg">
+                        <i class="fab fa-whatsapp"></i> (47) 99265-2523
+                    </a>
+                </div>
+                <div class="col-lg-6 animate-on-scroll">
+                    <div class="map-container">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14294.672322588046!2d-49.1235!3d-26.378!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjbCsDIyJzQwLjgiUyA0OcKwMDcnMjQuNiJX!5e0!3m2!1spt-BR!2sbr!4v1620000000000!5m2!1spt-BR!2sbr"
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Pedrelli Informática. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/js/main.js"></script>
+</body>
+
+</html>
